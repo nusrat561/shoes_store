@@ -1,7 +1,28 @@
-<h1>Welcome to Shoe Store 👟</h1>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shoes Store 👟</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
 
-<h2>Our Collection</h2>
+    <h1>👟 Welcome to My Shoes Store 👟</h1>
 
-{% for shoe in shoes %}
-    <img src="{{ shoe }}" width="200">
-{% endfor %}
+    <h2>Our Products</h2>
+
+    <div>
+        <h3>Nike Shoes</h3>
+        <img src="{{ url_for('static', filename='images/nike.jpg') }}" width="200">
+    </div>
+
+    <div>
+        <h3>Adidas Shoes</h3>
+        <img src="{{ url_for('static', filename='images/adidas.jpg') }}" width="200">
+    </div>
+
+    <div>
+        <h3>Puma Shoes</h3>
+        <img src="{{ url_for('static', filename='images/puma.jpg') }}" width="200">
+    </div>
+
+</body>
+</html>
